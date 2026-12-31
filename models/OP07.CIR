@@ -1,0 +1,10 @@
+* Simplified linear test ONLY. Pins + - V+ V- OUT
+.SUBCKT OP07 3 2 7 4 6
+RIN 3 2 33MEG
+RLOAD 7 4 4K
+G1 0 10 3 2 0.2
+R1 10 0 1MEG
+C1 10 0 53n
+E1 11 0 10 0 1
+RO 11 6 50
+.ENDS OP07
